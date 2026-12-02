@@ -1,0 +1,289 @@
+# إعلانات الوظائف في الموقع.
+# أي سطر يبدأ بعلامة # هو ملاحظة ولا يظهر في الموقع.
+#
+# لإضافة وظيفة:
+#   - اكتب عنوان الوظيفة في سطر لوحده.
+#   - تحته اكتب التفاصيل، كل نقطة في سطر.
+#   - بين كل وظيفة والتي بعدها سطر فاضي.
+#
+# سطور اختيارية تبدأ بالكلمة ثم نقطتين ثم القيمة:
+#   الشركة:  المكان:  النوع:  الراتب:  آخر موعد:  التقديم:
+# التقديم ممكن يكون لينك (يظهر زرار قدّم الآن) أو إيميل أو رقم أو أي كلام.
+# أي سطر يبدأ بشرطة وبعدها مسافة يظهر كنقطة في قايمة.
+#
+# لحذف وظيفة امسح سطورها كلها. ولو مفيش أي وظيفة بيظهر الموقع "لا توجد وظائف معلنة الآن".
+#
+# مثال (امسح علامة # من أول كل سطر عشان يظهر في الموقع):
+#
+# مهندس صيانة كهرباء
+# الشركة: اسم الشركة
+# المكان: الإسكندرية
+# النوع: دوام كامل
+# مطلوب مهندس لصيانة خطوط الإنتاج.
+# - خبرة في صيانة خطوط الإنتاج
+# - قراءة المخططات الكهربائية
+# آخر موعد: آخر الشهر
+# التقديم: https://example.com/apply
+
+"Teleperformance English🇬🇧
+⭐️ Job Details:
+- Nature of work: Call Center
+⭐️ Benefits:
+💰 Salary up to 19K
+🎓 Paid training
+🩺 Medical and Social insurance
+🚌 Transportation Provided
+💪 Gym access
+🛍️ Discounts in many shopping stores
+📱 Line for minutes and internet
+💶 KPIs paid in Euro, meaning your salary increases whenever the Euro rate changes
+⭐️ Requirements:
+🇬🇧 B2/C1 English
+🎓 Grads only 
+🇪🇬 Egyptians only
+🔄 Flexibility with rotational shifts
+⭐️ Working Conditions:
+📅 5 working days (2 days off)
+🔄 Rotational Shifts, Shift for ladies ends at 2 AM maximum
+📍 Job Location: 5th Settlement, New Cairo
+If you’re interested, Please do the following:
+1. Introduce yourself – Tell us a bit about you.
+2. ⁠Answer two questions – Choose one question from each group below:
+Group 1:
+- Have you ever faced a situation where doing the right thing was not easy?
+- ⁠Describe a time when you had to make a decision with incomplete information.
+Group 2:
+- How would you handle a difficult or angry customer?
+- ⁠Describe a challenging situation at work or during your studies and how you handled it.
+🎙️ Please send your answers in a Voice Note in English.
+We’ll review your answers and get back to you soon.
+Good luck 🤞🏻
+Hiring Genius Team 🧠"								
+
+
+
+"Teleperformance French🇫🇷
+⭐️ Job Details:
+- Nature of work: Call center
+⭐️ Benefits:
+💰 Salary: up to 26.5K 
+🎓 Paid training
+🩺 Medical and Social insurance
+🚌 Transportation is Provided
+⭐️ Requirements:
+🇫🇷 Bilingual (French B2 & English B1)
+🎓 Grads only
+🇪🇬 Egyptians only
+🔄 Flexibility with rotational shifts
+⭐️ Working Conditions:
+📅 5 working days (2 days off)
+🔄 Rotational shifts
+📍 Job Location: 5th Settlement, New Cairo
+If you’re interested, send 2 voice notes—one in French 🇫🇷 and the other in English 🇬🇧, talking about yourself, your favorite movie or book, or your hobbies.
+Hiring Genius 🧠"								
+
+
+"*🇬🇧 Teleperformance – English Account*
+*🔷Account: Streaming Platform*
+⭐️ Job Details:
+*🔷Nature of Work: Chat Support*
+*⭐️ Benefits:*
+💰 Salary: 10K EGP Net
+🎓 Paid Training
+🩺 Medical & Social Insurance
+❌ Transportation: Not Provided❌
+*⭐️ Requirements:*
+🇬🇧 English Level: B1+
+🎓 Graduates Only
+🇪🇬 Egyptians Only
+👥 70% Male Candidates
+🔄 Rotational shifts (24/7)
+*⭐️ Working Conditions:*
+📅 5 Working Days (2 Days Off)
+📍 Interview Location: Katameya 1
+📍 Job Location: Mohandessin
+If you’re interested, please follow the steps below:
+1. Introduce Yourself
+Tell us a little about yourself.
+2. Answer Two Questions
+Choose ONE question from each group below:
+Group 1:
+* Have you ever faced a situation where doing the right thing was not easy?
+* Describe a time when you had to make a decision with incomplete information.
+Group 2:
+* How would you handle a difficult or angry customer?
+* Describe a challenging situation at work or during your studies and explain how you handled it.
+🎙️ Please send your answers in an English voice note.
+Good luck🤞🏻
+Hiring Genius Team 🧠"								
+
+
+"*🇬🇧 Teleperformance – English Travel Account*
+*🔷Account: Travel Account*
+*⭐️ Job Details:*
+*🔷Nature of Work: Chat Support*
+⚠️ Training Duration: 4 Months
+*⭐️ Benefits:*
+💰 Salary: 17K EGP Net
+🎓 Paid Training
+🩺 Medical & Social Insurance
+❌ Transportation is NOT provided during training.❌
+*⭐️ Requirements:*
+🇬🇧 English Level: B2–C1
+🎓 Graduates Only
+🇪🇬 Egyptians Only
+🕓 Must be available for training shifts from 4:00 PM to 12:00 AM.
+*⭐️ Working Conditions:*
+📅 5 Working Days (2 Days Off)
+📍 Interview Location: One Kattameya
+📍 Training Location: 4 Months _ Mohandessin
+📍 Job Location After Training: Fifth Settlement, New Cairo
+If you’re interested, please follow the steps below:
+1. Introduce Yourself
+Tell us a little about yourself.
+2. Answer Two Questions
+Choose ONE question from each group below:
+Group 1:
+* Have you ever faced a situation where doing the right thing was not easy?
+* Describe a time when you had to make a decision with incomplete information.
+Group 2:
+* How would you handle a difficult or angry customer?
+* Describe a challenging situation at work or during your studies and explain how you handled it.
+🎙️ Please send your answers in an English voice note.
+Good luck🤞🏻
+Hiring Genius Team 🧠"								
+
+
+"*🌟 TTC,* in collaboration with *Hiring Genius 🧠*, is hiring motivated *Telesales Agents for a U.S. Account! 🇺🇸*
+*✅ Who Can Apply:*
+	•	Egyptians only 🇪🇬
+	•	Undergraduates, graduates, dropouts, and gap-year students are welcome
+	•	No prior experience needed – full training is provided!
+Age Range: 18-28 years old
+English Level:C1
+*💰 Compensation & Benefits:*
+▪️ 12,000 EGP Net Salary
+▪️ Unlimited Commissions 💸
+▪️ 1.5K KPIs Bonus
+▪️ Paid testing period + bonus upon passing 🎉
+▪️ Monthly, Quarterly & Yearly Bonuses 💰
+▪️ Transportation is not provided; however, a transportation allowance is available for females.
+▪️ The transportation allowance is determined based on the female's residential address.
+▪️ Medical and social insurance are provided.
+▪️ Insurance is optional.
+▪️ Friendly and collaborative team environment 🤝
+*🕐 Working Hours:*
+	•	Fixed shift: 3:00 PM – 11:00 PM (includes a 1-hour break)
+	•	Saturday & Sunday off – fixed weekends 
+📍 Location: Makram Ebeid – Nasr City
+🎙 How to Apply:
+Please send a voice note (minimum 2 minutes) that includes:
+1️⃣ A short self-introduction
+2️⃣ Share a challenging experience from work or school and how you handled it.
+Good luck 🤞🏻
+– Hiring Genius Team 🧠"								
+
+
+"*🇺🇸 Contact Center Company | In Collaboration with Hiring Genius 🧠*
+*🏢 Agency Name: Hiring Genius*
+*🔢 Agency Code: 111*
+*🚨 Now Hiring: Cold-Calling Telesales Agents 🚨*
+*📌 Position Details*
+*Job Title:* Cold-Calling Telesales Agent
+*Account:* 🇺🇸 US Medical Account
+*📍Location:* Abbassia
+*🔹 Requirements*
+• Egyptians only 🇪🇬
+• Graduates, Undergraduates, Gap Year & Dropouts are welcome
+• Age: 18–26 years
+• English Level: B2
+• No experience required! ✅
+*🕐 Working Details*
+• Working Hours: 3:30 PM – 11:30 PM
+• Days Off: Saturday & Sunday
+• On-site work
+*💰 Salary & Commission*
+• *12,000 EGP Net Basic Salary*
+• *Commission is uncapped*
+• Commission starts after successfully passing the *2-week training*
+*🚀 Benefits*
+• Promotion opportunities within 6 months
+• Social insurance is mandatory after they pass training 
+• Friendly & supportive work environment
+*🚗 Transportation*
+Door-to-Door Transportation is provided for *females only 🚌*
+*📍 Door-to-Door Transportation Areas:*
+Nasr City - Masr El Gedida - Heliopolis - Zaitoun - Gesr El Suez - Sheraton - El Nozha
+➡️ *Females living in* the listed areas: *Door-to-door transportation will be provided.*
+➡️ *Females living outside* the listed areas: *Transportation Allowance* will be provided.
+➡️ *Males living in or outside* the listed areas: *Transportation Allowance* will be provided.
+*🎙 Application Process*
+If you’re interested, please send a 1–2 minute voice note in English introducing yourself, talking about your experience, or discussing any topic of your choice.
+Good Luck 
+Hiring Genius Team 🧠"								
+
+
+
+"*🇺🇸 Central Tact | In Collaboration with Hiring Genius 🧠*
+*🚨 NOW HIRING: Debt Relief Cold Calling Agents*
+📍 Location: Dokki, Cairo – On-site
+*🔹 Requirements*
+* Egyptians and foreigners with a valid work permit/visa are welcome to apply.
+* Graduates, undergraduates, gap-year students, and dropouts are welcome.
+* Age: 18–35.
+* English proficiency: B2+ to C1.
+* Previous experience in Debt Relief, Outbound Telemarketing, and Cold Calling is mandatory.
+* Hands-on experience with the following tools is required:
+    VICIdial, GoHighLevel CRM, Forth CRM, PayPath AI CRM, and Discord.
+*🕐 Working Details*
+* Working Hours: 5:00 PM – 2:00 AM.
+* Break: 1 hour.
+* Days Off: Saturday & Sunday.
+* Work Mode: On-site.
+*💰 Salary & Compensation*
+* Net Salary: EGP 16,000.
+* Transportation Allowance: EGP 2,000.
+* First-Month KPI Bonus: EGP 1,000.
+* From the second month onward: Commission-based compensation, according to company policy.
+*🔷 Important Notes*
+* Online interviews.
+* Training is unpaid.
+📩 How to Apply*
+Please send a 1–2 minute voice note in English introducing yourself and covering the following points:
+1. Your previous experience in Debt Relief, Outbound Telemarketing, and Cold Calling, including the number of years or months of experience in each field.
+2. Your hands-on experience with the following tools: VICIdial, GoHighLevel CRM, Forth CRM, PayPath AI CRM, and Discord. Mention which tools you have used and for how long.
+3. A brief overview of your previous role and main responsibilities.
+🎙️ Record and share your voice note via Vocaroo:
+https://vocaroo.com/
+Good luck! 🤍
+Hiring Genius Team 🧠"								
+
+
+"*Central Tact | In Collaboration with Hiring Genius 🧠*
+*🚨 NOW HIRING: Appointment Setters – Digital Courses Account 🚨*
+🔹 Position: *Appointment Setter*
+*📍 Location: Dokki, Giza – On-site*
+*🔹 Requirements*
+* Egyptians are welcome to apply.
+* Foreigners can apply with a valid visa.
+* Graduates, undergraduates, gap-year students, and university dropouts are welcome.
+* Age: 18–35.
+* English Level: B2+/C1.
+* *🚨At least 3 months of sales experience in the BPO industry is required.🚨*
+*🕐 Working Details*
+* Job Type: Full-time.
+* Working Hours: 3:00 PM – 12:00 AM.
+* Days Off: 1 day off (to be confirmed).
+* Work Mode: On-site.
+*💰 Salary & Benefits*
+* Basic Salary: EGP 16,000 net + Commission unlimited up to 10k per week
+* Transportation Allowance: EGP 2,000 / or door to door for ladies
+✅ Online interviews are available.
+⚠️ Important Note: Training is unpaid.
+📩 How to Apply
+Please send a voice note in English introducing yourself and briefly describing your previous sales experience.
+🎙️ Record your voice note using Vocaroo:
+https://vocaroo.com/
+Good luck
+Hiring Genius Team 🧠"								
+								

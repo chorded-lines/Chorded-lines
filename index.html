@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أحمد علي إبراهيم | مهندس كهرباء وصيانة، الإسكندرية</title>
+<meta name="description" content="أحمد علي إبراهيم، مهندس كهرباء وصيانة في الإسكندرية: صيانة خطوط الإنتاج في مصانع الأغذية، وحاويات التبريد (الريفر)، وشبكات الجهد المنخفض ورسم GIS. وأكتب الشعر وقصص الأطفال وأعمل في الطباعة عند الطلب.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="أحمد علي إبراهيم | مهندس كهرباء وصيانة، الإسكندرية">
+<meta property="og:description" content="أحمد علي إبراهيم، مهندس كهرباء وصيانة في الإسكندرية: صيانة خطوط الإنتاج في مصانع الأغذية، وحاويات التبريد (الريفر)، وشبكات الجهد المنخفض ورسم GIS. وأكتب الشعر وقصص الأطفال وأعمل في الطباعة عند الطلب.">
+<meta property="og:locale" content="ar_EG">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Kufi+Arabic:wght@600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "أحمد علي إبراهيم محمد", "alternateName": ["Ahmed Ali Ibrahim Mohammad", "أحمد علي إبراهيم", "Ahmed Ali"], "jobTitle": "Electrical and Maintenance Engineer", "description": "أحمد علي إبراهيم، مهندس كهرباء وصيانة في الإسكندرية: صيانة خطوط الإنتاج في مصانع الأغذية، وحاويات التبريد (الريفر)، وشبكات الجهد المنخفض ورسم GIS. وأكتب الشعر وقصص الأطفال وأعمل في الطباعة عند الطلب.", "address": {"@type": "PostalAddress", "addressLocality": "الإسكندرية", "addressCountry": "EG"}, "knowsAbout": ["Industrial production-line maintenance", "Reefer container refrigeration", "Low-voltage power distribution", "GIS network mapping", "Arabic poetry", "Children's stories", "Print-on-demand"], "sameAs": ["https://www.linkedin.com/in/ahmed-ali-55ba22119", "https://www.youtube.com/@fos7amia", "https://www.redbubble.com/people/fablious-arts/shop"]}</script>
+<style>
+:root{
+  /* layout idea: one spine; four field colours (food, cold chain, distribution, writing) tie the hero panel, services and career timeline together */
+  --bg:#EEF1F3; --surface:#FFFFFF; --ink:#13202A; --muted:#52606B; --line:#C8D0D6;
+  --food:#C0392B; --cold:#D99A00; --power:#1D5CA8; --create:#7B4BB0;
+  --f-display:"IBM Plex Sans Condensed","Noto Kufi Arabic",system-ui,sans-serif;
+  --f-body:"IBM Plex Sans","IBM Plex Sans Arabic",system-ui,sans-serif;
+  --gutter:clamp(16px,4vw,40px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0E1A22; --surface:#15232D; --ink:#E7EDF0; --muted:#9BABB6; --line:#2A3B46;
+    --food:#EF6A5D; --cold:#F2B531; --power:#6AA5EE; --create:#B792E8;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0E1A22; --surface:#15232D; --ink:#E7EDF0; --muted:#9BABB6; --line:#2A3B46;
+  --food:#EF6A5D; --cold:#F2B531; --power:#6AA5EE; --create:#B792E8;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+[hidden]{display:none !important}
+html{-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.85 var(--f-body)}
+html[lang="en"] body{line-height:1.65}
+h1,h2,h3{font-family:var(--f-display);margin:0;line-height:1.3;text-wrap:balance}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--power);outline-offset:3px}
+html[lang="en"] .ar{display:none}
+html:not([lang="en"]) .en{display:none}
+.wrap{width:min(1120px,100% - 2*var(--gutter));margin-inline:auto}
+.hl{display:contents}
+
+/* colour roles */
+.d-food{--c:var(--food);--i:0}
+.d-cold{--c:var(--cold);--i:1}
+.d-power{--c:var(--power);--i:2}
+.d-create{--c:var(--create)}
+.dot{display:inline-block;flex:none;width:10px;height:10px;border-radius:50%;background:var(--c)}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:22px;min-height:60px}
+.brand{display:inline-flex;align-items:center;gap:12px;margin-inline-end:auto;font-family:var(--f-display);font-weight:700;font-size:1.15rem;text-decoration:none}
+.mark{display:inline-flex;gap:3px;height:22px}
+.mark i{width:4px;border-radius:1px}
+.mark i:nth-child(1){background:var(--food)}
+.mark i:nth-child(2){background:var(--cold)}
+.mark i:nth-child(3){background:var(--power)}
+.mark i:nth-child(4){background:var(--create)}
+.nav{display:flex;gap:22px}
+.nav a{padding-block:6px;color:var(--muted);font-size:.97rem;text-decoration:none}
+.nav a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:7px}
+@media (max-width:720px){.nav{display:none}}
+.lang{min-height:38px;padding:4px 14px;border:1px solid var(--line);border-radius:3px;background:var(--surface);color:var(--ink);font:500 .95rem var(--f-body);cursor:pointer}
+.lang:hover{border-color:var(--ink)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 20px;border:1.5px solid var(--ink);border-radius:3px;background:transparent;color:var(--ink);font:600 1rem var(--f-body);text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn:disabled:hover{background:transparent;color:var(--ink)}
+.btn-primary{background:var(--ink);color:var(--bg)}
+.btn-primary:hover{background:var(--power);border-color:var(--power);color:var(--bg)}
+.btn-primary:disabled:hover{background:var(--ink);color:var(--bg)}
+.btn-mini{min-height:36px;padding:4px 14px;font-size:.92rem;font-weight:500;border-width:1px}
+
+/* hero */
+.hero{padding-block:clamp(40px,7vw,84px) clamp(48px,7vw,92px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,6vw,80px);align-items:start}
+@media (max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+h1{font-size:clamp(2.1rem,5vw,3.5rem);font-weight:700;line-height:1.25}
+.role{margin-top:16px;font-family:var(--f-display);font-size:clamp(1.25rem,2.4vw,1.6rem);font-weight:600}
+.role-sub{color:var(--muted)}
+.lead{margin-top:22px;max-width:34em;font-size:1.15rem}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.direct{display:flex;flex-wrap:wrap;gap:4px 26px;margin-top:24px;color:var(--muted);font-size:.98rem}
+.direct a{text-underline-offset:4px}
+
+/* audience chooser: the same page opens on engineering, poetry or print-on-demand */
+main{--o-eng:1;--o-poetry:3;--o-print:4;--o-div:2;--o-create:3}
+main[data-view="poetry"]{--o-poetry:1;--o-print:2;--o-div:3;--o-eng:4;--o-create:1}
+main[data-view="print"]{--o-print:1;--o-poetry:2;--o-div:3;--o-eng:4;--o-create:1}
+.aud{margin-top:26px}
+.aud-label{margin-bottom:8px;color:var(--muted);font-size:.95rem}
+.aud-btns{display:flex;flex-wrap:wrap;gap:8px}
+.abtn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:8px 18px;border:1.5px solid var(--ink);border-radius:3px;background:var(--surface);color:var(--ink);font:600 1rem var(--f-body);cursor:pointer}
+.abtn:hover{background:color-mix(in srgb,var(--ink) 9%,var(--surface))}
+.abtn[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.abtn .dots{display:inline-flex;gap:4px}
+@media (max-width:520px){.aud-btns{flex-direction:column;align-items:stretch}.abtn{width:100%}}
+.aud-view{margin-top:6px}
+
+/* fields panel */
+.plate{background:var(--surface);border:1.5px solid var(--ink);border-radius:3px}
+.plate-head{display:flex;align-items:center;gap:14px;padding:14px 18px;border-bottom:1.5px solid var(--ink)}
+.plate-title{font-family:var(--f-display);font-size:1.1rem;font-weight:700}
+.lamps{display:flex;gap:7px}
+.lamp{width:12px;height:12px;border-radius:50%;background:var(--c);animation:energize 1.1s ease-out both}
+.lamp.d-cold{animation-delay:.3s}
+.lamp.d-power{animation-delay:.6s}
+.lamp.d-create{animation-delay:.9s}
+@keyframes energize{
+  0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--c) 65%,transparent)}
+  100%{box-shadow:0 0 0 11px transparent}
+}
+@media (prefers-reduced-motion:reduce){.lamp{animation:none}}
+.plate-rows{display:flex;flex-direction:column;clip-path:inset(0 0 1px 0)}
+.frow{padding:14px 18px;border-bottom:1px solid var(--line)}
+.frow.fr-eng{order:var(--o-eng)}
+.frow.fr-create{order:var(--o-create)}
+.fname{display:flex;align-items:center;gap:10px;font-family:var(--f-display);font-size:1.1rem;font-weight:700;line-height:1.5}
+.fdesc{margin-top:2px;padding-inline-start:20px;color:var(--muted);font-size:.97rem;line-height:1.75}
+
+/* sections */
+.sec{border-top:1px solid var(--line);padding-block:clamp(56px,8vw,96px);scroll-margin-top:56px}
+.sec-head{display:grid;gap:12px;max-width:42rem;margin-bottom:clamp(28px,4vw,48px)}
+h2{font-size:clamp(1.7rem,3.4vw,2.4rem);font-weight:700}
+.sec-head p{color:var(--muted)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:.9rem;color:var(--muted)}
+.tool{display:inline-block;padding:1px 10px;border:1px solid var(--line);border-radius:2px;background:var(--bg);font-size:.86rem;line-height:1.8}
+.tools{display:flex;flex-wrap:wrap;gap:6px}
+
+/* services */
+.filters{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:24px}
+.filters-label{margin-inline-end:6px;color:var(--muted);font-size:.95rem}
+.fbtn{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:6px 14px;border:1px solid var(--line);border-radius:3px;background:var(--surface);color:var(--ink);font:500 .95rem var(--f-body);cursor:pointer}
+.fbtn:hover{border-color:var(--ink)}
+.fbtn[aria-pressed="true"]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media (max-width:1000px){.svc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.svc-grid{grid-template-columns:minmax(0,1fr)}}
+.svc[data-aud="engineering"]{order:var(--o-eng)}
+.svc[data-aud="poetry"]{order:var(--o-poetry)}
+.svc[data-aud="print"]{order:var(--o-print)}
+.svc-divider{grid-column:1/-1;order:var(--o-div);margin-top:12px;padding-top:20px;border-top:1px dashed var(--muted);color:var(--muted);font:600 1.05rem var(--f-display)}
+.svc{position:relative;display:flex;flex-direction:column;gap:12px;padding:28px 24px 24px;border:1px solid var(--line);border-radius:2px;background:var(--surface)}
+.svc::before{content:"";position:absolute;inset-inline:-1px;top:-1px;height:5px;background:var(--rule)}
+html[dir="rtl"] .svc::before{transform:scaleX(-1)}
+.svc .tags{display:flex;flex-wrap:wrap;gap:4px 16px}
+.svc h3{font-size:1.28rem;font-weight:700}
+.svc .tools{margin-top:auto;padding-top:6px}
+.svc-link{align-self:flex-start;font-weight:600;text-underline-offset:5px}
+
+/* timeline on a three-conductor bus */
+#experience{--sp:16px;--pad:calc(2*var(--sp) + 36px)}
+.timeline{position:relative}
+.bus{position:absolute;inset-inline-start:0;top:14px;bottom:0;width:calc(2*var(--sp) + 4px)}
+.bus i{position:absolute;top:0;bottom:0;width:4px;border-radius:2px;background:var(--c);inset-inline-start:calc(var(--i)*var(--sp))}
+.job{position:relative;padding-inline-start:var(--pad);padding-bottom:clamp(36px,5vw,56px)}
+.job:last-child{padding-bottom:0}
+.tap{position:absolute;top:13px;height:3px;background:var(--c);inset-inline-start:calc(var(--i)*var(--sp));width:calc(var(--pad) - var(--i)*var(--sp) - 10px);z-index:1}
+.tap::before{content:"";position:absolute;top:-5px;inset-inline-start:-4.5px;width:13px;height:13px;border-radius:50%;border:3px solid var(--c);background:var(--bg)}
+.when{font-family:var(--f-display);font-size:1.02rem;font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums}
+.job h3{margin-top:2px;font-size:1.32rem;font-weight:700}
+.org{margin-top:2px;color:var(--muted)}
+.jobtag{margin-top:8px}
+.job ul{display:grid;gap:8px;max-width:64ch;margin:14px 0 0;padding-inline-start:1.2em}
+.early{margin-top:clamp(32px,4vw,48px);padding:20px 0 0 0;padding-inline-start:var(--pad);border-top:1px dashed var(--line);color:var(--muted)}
+.early p{max-width:64ch}
+@media (max-width:560px){#experience{--sp:12px;--pad:calc(2*var(--sp) + 28px)}}
+
+/* skills */
+.skills{max-width:60rem}
+.sk{display:grid;grid-template-columns:9.5rem minmax(0,1fr);gap:10px 20px;padding-block:16px;border-top:1px solid var(--line)}
+.sk h3{font-size:1.02rem;font-weight:700;line-height:1.7}
+.sk p{max-width:60ch}
+@media (max-width:560px){.sk{grid-template-columns:minmax(0,1fr)}}
+
+/* hiring genius bulletin */
+.hg-empty{max-width:42rem;padding:22px 24px;border:1px dashed var(--muted);border-radius:2px;color:var(--muted)}
+.board{display:grid;gap:10px;justify-items:start;margin:0}
+.board-btn{display:block;max-width:min(100%,780px);padding:0;border:1px solid var(--line);border-top:5px solid var(--ink);border-radius:2px;background:var(--surface);cursor:zoom-in}
+.board-btn img{display:block;max-width:100%;max-height:760px;height:auto;margin-inline:auto}
+.board figcaption{color:var(--muted);font-size:.9rem}
+.lightbox{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:24px;background:rgba(8,14,19,.88);cursor:zoom-out}
+.lightbox img{max-width:100%;max-height:100%;object-fit:contain;background:#fff}
+.lightbox-close{position:absolute;top:16px;inset-inline-end:16px;min-height:40px;padding:6px 16px;border:0;border-radius:3px;background:#fff;color:#13202A;font:600 1rem var(--f-body);cursor:pointer}
+
+/* hiring genius jobs written as text */
+.jobs-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+@media (max-width:760px){.jobs-grid{grid-template-columns:minmax(0,1fr)}}
+.hg-job{display:flex;flex-direction:column;gap:12px;padding:24px;border:1px solid var(--line);border-top:5px solid var(--ink);border-radius:2px;background:var(--surface)}
+.hg-job h3{font-size:1.28rem;font-weight:700}
+.hg-meta{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;margin:0}
+.hg-meta dt{color:var(--muted);font-size:.95rem}
+.hg-meta dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+.hg-text{max-width:60ch;overflow-wrap:anywhere}
+.hg-list{display:grid;gap:6px;max-width:60ch;margin:0;padding-inline-start:1.2em;overflow-wrap:anywhere}
+.hg-body{display:grid;gap:6px}
+.hg-body.clamped{max-height:19rem;overflow:hidden;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+.hg-body .hg-text{max-width:none}
+.hg-head{margin-top:10px;font-weight:700}
+.hg-body>:first-child{margin-top:0}
+.hg-job .hg-title-long{font-size:1.08rem}
+.hg-more{align-self:flex-start;min-height:44px;padding:6px 16px;border:1.5px solid var(--ink);border-radius:3px;background:transparent;color:var(--ink);font:600 .95rem var(--f-body);cursor:pointer}
+.hg-more:hover{background:color-mix(in srgb,var(--ink) 9%,transparent)}
+.hg-apply{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:auto;padding-top:6px;overflow-wrap:anywhere}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:start}
+@media (max-width:860px){.contact-grid{grid-template-columns:minmax(0,1fr)}}
+.crow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding-block:16px;border-top:1px solid var(--line)}
+.clabel{flex:0 0 7.5rem;color:var(--muted);font-size:.95rem}
+.cval{font-family:var(--f-display);font-size:1.2rem;font-weight:600;overflow-wrap:anywhere}
+.cval a{text-underline-offset:5px}
+.direct-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.builder{display:grid;gap:18px;padding:22px;border:1.5px solid var(--ink);border-radius:3px;background:var(--surface)}
+.builder h3{font-size:1.2rem;font-weight:700}
+.field label{display:block;margin-bottom:6px;font-size:.95rem;font-weight:600}
+select,textarea,input[type="url"],input[type="file"]{width:100%;padding:10px 12px;border:1px solid var(--ink);border-radius:2px;background:var(--bg);color:var(--ink);font:400 1rem/1.7 var(--f-body)}
+textarea{min-height:110px;resize:vertical}
+input[type="file"]::file-selector-button{margin-inline-end:12px;padding:8px 16px;border:1.5px solid var(--ink);border-radius:3px;background:var(--surface);color:var(--ink);font:600 .95rem var(--f-body);cursor:pointer}
+.preview{padding:12px 16px;border-inline-start:4px solid var(--power);background:var(--bg);font-size:.95rem;line-height:1.75;white-space:pre-wrap;overflow-wrap:anywhere}
+.preview-label{margin-bottom:6px;color:var(--muted);font-size:.9rem}
+.builder-actions{display:flex;flex-wrap:wrap;gap:12px}
+.note{color:var(--muted);font-size:.92rem}
+
+/* owner panel */
+.admin-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
+@media (max-width:860px){.admin-grid{grid-template-columns:minmax(0,1fr)}}
+.admin-preview img{display:block;max-width:100%;max-height:260px;border:1px solid var(--line);background:#fff}
+.admin-status{min-height:1.9em;margin-top:18px;color:var(--muted)}
+.admin-status.err{color:var(--food);font-weight:600}
+
+/* footer, toast */
+.foot{border-top:1px solid var(--line);padding-block:28px;color:var(--muted);font-size:.92rem}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+.toast{position:fixed;inset-inline:0;bottom:20px;display:flex;justify-content:center;padding-inline:16px;pointer-events:none}
+/* search */
+.vh{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.search-sec{padding-block:22px;border-top:1px solid var(--line);background:var(--surface)}
+.search-sec.has-q{position:sticky;top:61px;z-index:15;padding-block:10px;box-shadow:0 1px 0 var(--line)}
+.sform{position:relative;display:flex;align-items:center;max-width:760px;margin:0}
+.sform input{flex:1;min-width:0;min-height:52px;padding-block:8px;padding-inline:46px 48px;border:1.5px solid var(--ink);border-radius:3px;background:var(--bg);color:var(--ink);font:400 1.05rem var(--f-body);-webkit-appearance:none;appearance:none}
+.sform input::placeholder{color:var(--muted);opacity:1}
+.sform input::-webkit-search-cancel-button,.sform input::-webkit-search-decoration{-webkit-appearance:none;appearance:none;display:none}
+.sico{position:absolute;inset-inline-start:14px;width:20px;height:20px;color:var(--muted);pointer-events:none}
+.sclear{position:absolute;inset-inline-end:4px;display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:3px;background:transparent;color:var(--ink);cursor:pointer}
+.sclear:hover{background:color-mix(in srgb,var(--ink) 9%,transparent)}
+.sclear svg{width:18px;height:18px}
+.sres{margin-top:12px;font-size:.95rem;color:var(--muted)}
+.shint{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.qchip{min-height:36px;padding:2px 14px;border:1px solid var(--line);border-radius:3px;background:var(--bg);color:var(--ink);font:500 .92rem var(--f-body);cursor:pointer}
+.qchip:hover{border-color:var(--ink)}
+.sum{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.sum .scount{color:var(--ink);font-weight:600}
+.sjump{display:inline-flex;align-items:center;gap:8px;min-height:34px;padding:0 12px;border:1px solid var(--line);border-radius:3px;background:var(--bg);color:var(--ink);text-decoration:none;white-space:nowrap}
+.sjump:hover{border-color:var(--ink)}
+.sjump b{font-weight:600}
+.sum .snone a{color:var(--ink);font-weight:600}
+@media (max-width:640px){
+  .search-sec.has-q .sform input{min-height:46px}
+  .search-sec.has-q .sres{margin-top:8px}
+  .search-sec.has-q .sum{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+  .search-sec.has-q .sum::-webkit-scrollbar{display:none}
+  .search-sec.has-q .sjump{min-height:30px;flex:none}
+  .search-sec.has-q .scount{flex:none}
+}
+.hsearch{display:inline-grid;place-items:center;width:38px;height:38px;border:1px solid var(--line);border-radius:3px;background:var(--surface);color:var(--ink);cursor:pointer;padding:0}
+.hsearch:hover{border-color:var(--ink)}
+.hsearch svg{width:18px;height:18px}
+.search-sec{scroll-margin-top:61px}
+.s-off{display:none !important}
+html.q-on .filters,html.q-on .svc-divider{display:none}
+html.q-on .sec{scroll-margin-top:170px}
+mark.hit{background:color-mix(in srgb,var(--cold) 48%,transparent);color:inherit;border-radius:2px}
+.toast span{padding:10px 18px;border-radius:3px;background:var(--ink);color:var(--bg);font-size:.95rem;opacity:0;transform:translateY(8px);transition:opacity .2s,transform .2s}
+.toast.on span{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.toast span{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><span class="ar" lang="ar">م. أحمد علي</span><span class="en" lang="en">Eng. Ahmed Ali</span></span></a>
+    <nav class="nav" data-aria-ar="التنقل" data-aria-en="Sections" aria-label="التنقل">
+      <a href="#services"><span class="ar" lang="ar">الخدمات</span><span class="en" lang="en">Services</span></a>
+      <a href="#experience"><span class="ar" lang="ar">الخبرات</span><span class="en" lang="en">Experience</span></a>
+      <a href="#skills"><span class="ar" lang="ar">المهارات</span><span class="en" lang="en">Skills</span></a>
+      <a href="#jobs"><span class="ar" lang="ar">وظائف</span><span class="en" lang="en">Jobs</span></a>
+      <a href="#contact"><span class="ar" lang="ar">تواصل</span><span class="en" lang="en">Contact</span></a>
+    </nav>
+    <button type="button" class="hsearch" id="hsearch" data-aria-ar="بحث في الصفحة" data-aria-en="Search this page" aria-label="بحث في الصفحة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
+    <button type="button" class="lang" id="lang-toggle"><span class="ar" lang="en">English</span><span class="en" lang="ar">العربية</span></button>
+  </div>
+</header>
+
+<main id="top" data-view="engineering">
+
+<section class="hero">
+  <div class="wrap">
+    <div class="intro">
+      <h1><span class="ar" lang="ar">أحمد علي إبراهيم محمد</span><span class="en" lang="en">Ahmed Ali Ibrahim Mohammad</span></h1>
+      <div class="aud" role="group" data-aria-ar="اختر ما تبحث عنه" data-aria-en="Choose what you are looking for" aria-label="اختر ما تبحث عنه">
+        <p class="aud-label"><span class="ar" lang="ar">ما الذي تبحث عنه؟</span><span class="en" lang="en">What are you looking for?</span></p>
+        <div class="aud-btns">
+          <button type="button" class="abtn" data-aud="engineering" aria-pressed="true"><span class="dots" aria-hidden="true"><i class="dot d-food"></i><i class="dot d-cold"></i><i class="dot d-power"></i></span><span class="ar" lang="ar">خدمات هندسية</span><span class="en" lang="en">Engineering services</span></button>
+          <button type="button" class="abtn" data-aud="poetry" aria-pressed="false"><i class="dot d-create" aria-hidden="true"></i><span class="ar" lang="ar">شعر وقصص أطفال</span><span class="en" lang="en">Poetry and children's stories</span></button>
+          <button type="button" class="abtn" data-aud="print" aria-pressed="false"><i class="dot d-create" aria-hidden="true"></i><span class="ar" lang="ar">طباعة عند الطلب</span><span class="en" lang="en">Print-on-demand</span></button>
+        </div>
+      </div>
+      <div class="aud-views">
+        <div class="aud-view" data-aud="engineering">
+          <p class="role"><span class="ar" lang="ar">مهندس كهرباء وصيانة</span><span class="en" lang="en">Electrical and maintenance engineer</span></p>
+          <p class="role-sub"><span class="ar" lang="ar">مصانع الأغذية، سلسلة التبريد، المرافق وشبكات التوزيع</span><span class="en" lang="en">Food manufacturing, cold chain, utilities and power distribution</span></p>
+          <p class="lead"><span class="ar" lang="ar">أكثر من 15 سنة في صيانة خطوط الإنتاج وحاويات التبريد وشبكات الجهد المنخفض. أشخّص العطل بسرعة، وأبني نظام صيانة يمنع التوقف قبل أن يبدأ. وإلى جانب الهندسة أكتب الشعر وقصص الأطفال وأعمل في الطباعة عند الطلب.</span><span class="en" lang="en">More than 15 years maintaining production lines, refrigerated containers and low-voltage networks. I diagnose faults fast and build maintenance systems that stop breakdowns before they start. Alongside engineering, I write poetry and children's stories and work in print-on-demand.</span></p>
+          <div class="cta">
+            <a class="btn btn-primary" href="https://wa.me/201224787657" target="_blank" rel="noopener"><span class="ar" lang="ar">راسلني على واتساب</span><span class="en" lang="en">Message me on WhatsApp</span></a>
+            <a class="btn" href="#services"><span class="ar" lang="ar">استعرض الخدمات</span><span class="en" lang="en">See the services</span></a>
+          </div>
+        </div>
+        <div class="aud-view" data-aud="poetry" hidden>
+          <p class="role"><span class="ar" lang="ar">كتابة الشعر العربي وقصص الأطفال</span><span class="en" lang="en">Arabic poetry and children's stories</span></p>
+          <p class="role-sub"><span class="ar" lang="ar">قصيدة أو قصة حسب موضوعك أو مناسبتك</span><span class="en" lang="en">A poem or a story for your subject or occasion</span></p>
+          <p class="lead"><span class="ar" lang="ar">أكتب الشعر العربي، وأكتب قصصا للأطفال بفكرة وشخصيات وأسلوب يناسب العمر الذي تستهدفه. أخبرني بموضوعك أو مناسبتك على واتساب.</span><span class="en" lang="en">I write Arabic poetry, and I write stories for children with an idea, characters and a style that suit the age you are targeting. Tell me your subject or occasion on WhatsApp.</span></p>
+          <div class="cta">
+            <a class="btn btn-primary" href="https://wa.me/201224787657" target="_blank" rel="noopener"><span class="ar" lang="ar">اطلب قصيدة أو قصة</span><span class="en" lang="en">Ask for a poem or a story</span></a>
+            <a class="btn" data-link="youtube_lit" hidden target="_blank" rel="noopener"><span class="ar" lang="ar">شاهد قناتي على يوتيوب</span><span class="en" lang="en">Watch my YouTube channel</span></a>
+            <a class="btn" href="#services"><span class="ar" lang="ar">استعرض الخدمات</span><span class="en" lang="en">See the services</span></a>
+          </div>
+        </div>
+        <div class="aud-view" data-aud="print" hidden>
+          <p class="role"><span class="ar" lang="ar">الطباعة عند الطلب</span><span class="en" lang="en">Print-on-demand</span></p>
+          <p class="role-sub"><span class="ar" lang="ar">تصميمات أنشرها على Redbubble</span><span class="en" lang="en">Designs I publish on Redbubble</span></p>
+          <p class="lead"><span class="ar" lang="ar">أعمل في الطباعة عند الطلب، ولدي حساب على Redbubble أنشر عليه التصميمات. يمكنك تصفح الحساب مباشرة.</span><span class="en" lang="en">I work in print-on-demand and have a Redbubble account where I publish designs. You can browse the account directly.</span></p>
+          <div class="cta">
+            <a class="btn btn-primary" data-link="redbubble" hidden target="_blank" rel="noopener"><span class="ar" lang="ar">شاهد حسابي على Redbubble</span><span class="en" lang="en">See my Redbubble account</span></a>
+            <a class="btn" href="https://wa.me/201224787657" target="_blank" rel="noopener"><span class="ar" lang="ar">راسلني على واتساب</span><span class="en" lang="en">Message me on WhatsApp</span></a>
+            <a class="btn" href="#services"><span class="ar" lang="ar">استعرض الخدمات</span><span class="en" lang="en">See the services</span></a>
+          </div>
+        </div>
+      </div>
+      <p class="direct">
+        <a dir="ltr" href="tel:+201224787657">+20 122 478 7657</a>
+        <a dir="ltr" href="mailto:Ahmed.ali.badr87@gmail.com">Ahmed.ali.badr87@gmail.com</a>
+        <span class="hl" id="hero-links"></span>
+        <span><span class="ar" lang="ar">الإسكندرية، مصر</span><span class="en" lang="en">Alexandria, Egypt</span></span>
+      </p>
+    </div>
+
+    <aside class="plate" data-aria-ar="مجالات عملي" data-aria-en="Where I work" aria-label="مجالات عملي">
+      <div class="plate-head">
+        <span class="lamps" aria-hidden="true"><i class="lamp d-food"></i><i class="lamp d-cold"></i><i class="lamp d-power"></i><i class="lamp d-create"></i></span>
+        <p class="plate-title"><span class="ar" lang="ar">مجالات عملي</span><span class="en" lang="en">Where I work</span></p>
+      </div>
+      <div class="plate-rows"><div class="frow fr-eng"><p class="fname"><i class="dot d-food" aria-hidden="true"></i><span><span class="ar" lang="ar">تصنيع الأغذية</span><span class="en" lang="en">Food manufacturing</span></span></p><p class="fdesc"><span class="ar" lang="ar">خطوط العصائر والمعلبات ومعجون الطماطم واللحوم، وماكينات الحقن والنفخ والمرافق.</span><span class="en" lang="en">Juice, canned-food, tomato-paste and meat lines, injection and blow-molding machines, and utilities.</span></p></div><div class="frow fr-eng"><p class="fname"><i class="dot d-cold" aria-hidden="true"></i><span><span class="ar" lang="ar">سلسلة التبريد</span><span class="en" lang="en">Cold chain</span></span></p><p class="fdesc"><span class="ar" lang="ar">حاويات الريفر وفحص ما قبل الرحلة وأعطال كروت التحكم.</span><span class="en" lang="en">Reefer containers, pre-trip inspection and control-board faults.</span></p></div><div class="frow fr-eng"><p class="fname"><i class="dot d-power" aria-hidden="true"></i><span><span class="ar" lang="ar">التوزيع والمرافق</span><span class="en" lang="en">Distribution & utilities</span></span></p><p class="fdesc"><span class="ar" lang="ar">شبكات الجهد المنخفض وغرف المحولات والتوسعات وموازنة الأحمال.</span><span class="en" lang="en">LV networks, transformer rooms, extensions and load balancing.</span></p></div><div class="frow fr-create"><p class="fname"><i class="dot d-create" aria-hidden="true"></i><span><span class="ar" lang="ar">الكتابة والطباعة عند الطلب</span><span class="en" lang="en">Writing and print-on-demand</span></span></p><p class="fdesc"><span class="ar" lang="ar">الشعر العربي وقصص الأطفال والطباعة عند الطلب.</span><span class="en" lang="en">Arabic poetry, children's stories and print-on-demand.</span></p></div></div>
+    </aside>
+  </div>
+</section>
+
+<section class="search-sec" id="search" data-aria-ar="بحث في الصفحة" data-aria-en="Search this page" aria-label="بحث في الصفحة">
+  <div class="wrap">
+    <form class="sform" id="sform" role="search" novalidate>
+      <svg class="sico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+      <label class="vh" for="q"><span class="ar" lang="ar">ابحث في الخدمات والخبرات والمهارات والوظائف</span><span class="en" lang="en">Search services, experience, skills and jobs</span></label>
+      <input id="q" name="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" dir="auto" placeholder="ابحث في الخدمات والخبرات والوظائف" data-ph-ar="ابحث في الخدمات والخبرات والوظائف" data-ph-en="Search services, experience and jobs">
+      <button type="button" class="sclear" id="sclear" hidden data-aria-ar="مسح البحث" data-aria-en="Clear search" aria-label="مسح البحث"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    </form>
+    <div class="sres">
+      <div class="shint" id="shint"><span><span class="ar" lang="ar">جرّب:</span><span class="en" lang="en">Try:</span></span><button type="button" class="qchip" data-ar="PLC" data-en="PLC">PLC</button><button type="button" class="qchip" data-ar="تبريد" data-en="Refrigeration">تبريد</button><button type="button" class="qchip" data-ar="شعر" data-en="Poetry">شعر</button></div>
+      <div class="sum" id="ssum" role="status" aria-live="polite" hidden></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2><span class="ar" lang="ar">الخدمات</span><span class="en" lang="en">Services</span></h2>
+      <p><span class="ar" lang="ar">خدمات الهندسة والصيانة، وخدمات الكتابة والطباعة عند الطلب. الهندسية منها مبنية على أعمال نفذتها فعلا.</span><span class="en" lang="en">Engineering and maintenance services, and writing and print-on-demand services. The engineering ones are based on work I have actually done.</span></p>
+    </div>
+    <div class="filters" role="group" data-aria-ar="تصفية الخدمات حسب المجال" data-aria-en="Filter services by field" aria-label="تصفية الخدمات حسب المجال">
+      <span class="filters-label"><span class="ar" lang="ar">حسب المجال</span><span class="en" lang="en">By field</span></span>
+      <button type="button" class="fbtn" data-d="all" aria-pressed="true"><span class="ar" lang="ar">الكل</span><span class="en" lang="en">All</span></button>
+      <button type="button" class="fbtn" data-d="food" aria-pressed="false"><i class="dot d-food" aria-hidden="true"></i><span class="ar" lang="ar">تصنيع الأغذية</span><span class="en" lang="en">Food manufacturing</span></button><button type="button" class="fbtn" data-d="cold" aria-pressed="false"><i class="dot d-cold" aria-hidden="true"></i><span class="ar" lang="ar">سلسلة التبريد</span><span class="en" lang="en">Cold chain</span></button><button type="button" class="fbtn" data-d="power" aria-pressed="false"><i class="dot d-power" aria-hidden="true"></i><span class="ar" lang="ar">التوزيع والمرافق</span><span class="en" lang="en">Distribution & utilities</span></button><button type="button" class="fbtn" data-d="create" aria-pressed="false"><i class="dot d-create" aria-hidden="true"></i><span class="ar" lang="ar">الكتابة والطباعة عند الطلب</span><span class="en" lang="en">Writing and print-on-demand</span></button>
+    </div>
+    <div class="svc-grid"><article class="svc" data-aud="engineering" data-domains="food power" style="--rule:linear-gradient(90deg,var(--food) 0% 50%,var(--power) 50% 100%)"><div class="tags"><span class="tag"><i class="dot d-food" aria-hidden="true"></i><span class="ar" lang="ar">تصنيع الأغذية</span><span class="en" lang="en">Food manufacturing</span></span><span class="tag"><i class="dot d-power" aria-hidden="true"></i><span class="ar" lang="ar">التوزيع والمرافق</span><span class="en" lang="en">Distribution & utilities</span></span></div><h3><span class="ar" lang="ar">نظام صيانة وقائية للمصنع</span><span class="en" lang="en">Preventive maintenance system for a plant</span></h3><p><span class="ar" lang="ar">أرتب الصيانة بحيث يُمنع التوقف قبل حدوثه: خطة دورية، ومعدات احتياطية جاهزة للتبديل الفوري في الأماكن الحرجة، وتحليل لجذور الأعطال المتكررة. مناسب للمصانع الجديدة والقائمة.</span><span class="en" lang="en">I set maintenance up so stoppages are prevented before they happen: a routine plan, standby equipment ready for immediate changeover at critical points, and root-cause analysis of repeat faults. Suits new and existing plants.</span></p><div class="tools"><span class="tool"><span class="ar" lang="ar">خطة صيانة دورية</span><span class="en" lang="en">Routine maintenance plan</span></span><span class="tool"><span class="ar" lang="ar">معدات احتياطية جاهزة</span><span class="en" lang="en">Standby equipment</span></span><span class="tool"><span class="ar" lang="ar">تحليل جذور الأعطال</span><span class="en" lang="en">Root-cause analysis</span></span></div></article><article class="svc" data-aud="engineering" data-domains="food" style="--rule:var(--food)"><div class="tags"><span class="tag"><i class="dot d-food" aria-hidden="true"></i><span class="ar" lang="ar">تصنيع الأغذية</span><span class="en" lang="en">Food manufacturing</span></span></div><h3><span class="ar" lang="ar">أعطال خطوط الإنتاج والتحكم</span><span class="en" lang="en">Production-line faults and control systems</span></h3><p><span class="ar" lang="ar">تشخيص وإصلاح الأعطال الكهربائية وأعطال أنظمة التحكم في خطوط الإنتاج والمرافق، مع تجهيز معدات احتياطية للتبديل الفوري لتقليل زمن التوقف.</span><span class="en" lang="en">Diagnosing and repairing electrical and control faults on production lines and utilities, with standby equipment kept ready for immediate changeover to cut stoppage time.</span></p><div class="tools"><span class="tool" dir="ltr">Siemens S7-300/400</span><span class="tool" dir="ltr">WinCC HMI</span><span class="tool" dir="ltr">PROFIBUS</span><span class="tool" dir="ltr">Modbus</span><span class="tool" dir="ltr">Danfoss VFD</span><span class="tool" dir="ltr">Servo drives</span><span class="tool" dir="ltr">SIDEL blowers</span><span class="tool" dir="ltr">Shrink wrappers</span><span class="tool" dir="ltr">Cappers</span><span class="tool" dir="ltr">Chillers</span></div></article><article class="svc" data-aud="engineering" data-domains="cold" style="--rule:var(--cold)"><div class="tags"><span class="tag"><i class="dot d-cold" aria-hidden="true"></i><span class="ar" lang="ar">سلسلة التبريد</span><span class="en" lang="en">Cold chain</span></span></div><h3><span class="ar" lang="ar">حاويات التبريد (Reefer)</span><span class="en" lang="en">Reefer container refrigeration</span></h3><p><span class="ar" lang="ar">فحص قبل الرحلة لمنع تعطل سلسلة التبريد أثناء الشحن، وتشخيص وإصلاح الأعطال الكهربائية وأعطال تحكم الكمبروسور وكروت الإلكترونيات في الحاويات المبردة التجارية، تحت ضغط مواعيد الشحن.</span><span class="en" lang="en">Pre-trip inspection to prevent cold-chain failures in transit, plus diagnosis and repair of electrical, compressor-control and electronic control-board faults on commercial refrigerated containers, under time-critical shipping schedules.</span></p><div class="tools"><span class="tool"><span class="ar" lang="ar">فحص قبل الرحلة</span><span class="en" lang="en">Pre-trip inspection</span></span><span class="tool"><span class="ar" lang="ar">تحكم الكمبروسور</span><span class="en" lang="en">Compressor control</span></span><span class="tool"><span class="ar" lang="ar">كروت التحكم الإلكترونية</span><span class="en" lang="en">Electronic control boards</span></span></div></article><article class="svc" data-aud="engineering" data-domains="power" style="--rule:var(--power)"><div class="tags"><span class="tag"><i class="dot d-power" aria-hidden="true"></i><span class="ar" lang="ar">التوزيع والمرافق</span><span class="en" lang="en">Distribution & utilities</span></span></div><h3><span class="ar" lang="ar">شبكات الجهد المنخفض وغرف المحولات</span><span class="en" lang="en">LV networks and transformer rooms</span></h3><p><span class="ar" lang="ar">تشغيل الشبكة وصيانتها وموازنة الأحمال والتوسعات والاستجابة للأعطال، مع خطة تحسين سنوية للغرف الأكثر أعطالا واستبدال الكابلات الهوائية والأرضية عند الحاجة.</span><span class="en" lang="en">Network operation and maintenance, load balancing, extensions and fault response, with a yearly improvement plan for the most fault-prone rooms and replacement of overhead and underground cables where needed.</span></p><div class="tools"><span class="tool"><span class="ar" lang="ar">توزيع الجهد المنخفض</span><span class="en" lang="en">LV distribution</span></span><span class="tool"><span class="ar" lang="ar">غرف المحولات</span><span class="en" lang="en">Transformer rooms</span></span><span class="tool" dir="ltr">Switchgear</span><span class="tool"><span class="ar" lang="ar">موازنة الأحمال</span><span class="en" lang="en">Load balancing</span></span><span class="tool"><span class="ar" lang="ar">العدادات</span><span class="en" lang="en">Metering</span></span></div></article><article class="svc" data-aud="engineering" data-domains="power" style="--rule:var(--power)"><div class="tags"><span class="tag"><i class="dot d-power" aria-hidden="true"></i><span class="ar" lang="ar">التوزيع والمرافق</span><span class="en" lang="en">Distribution & utilities</span></span></div><h3><span class="ar" lang="ar">رسم وتقدير فني للشبكات</span><span class="en" lang="en">Network mapping and technical estimation</span></h3><p><span class="ar" lang="ar">رسم أصول الشبكة على نظم المعلومات الجغرافية (GIS) وإعداد التقدير الفني لأعمال الشبكات والتوسعات.</span><span class="en" lang="en">Mapping network assets on GIS and preparing the technical estimate for network works and extensions.</span></p><div class="tools"><span class="tool" dir="ltr">ArcGIS</span><span class="tool" dir="ltr">AutoCAD</span><span class="tool"><span class="ar" lang="ar">تقدير فني</span><span class="en" lang="en">Technical estimation</span></span></div></article><article class="svc" data-aud="engineering" data-domains="food power" style="--rule:linear-gradient(90deg,var(--food) 0% 50%,var(--power) 50% 100%)"><div class="tags"><span class="tag"><i class="dot d-food" aria-hidden="true"></i><span class="ar" lang="ar">تصنيع الأغذية</span><span class="en" lang="en">Food manufacturing</span></span><span class="tag"><i class="dot d-power" aria-hidden="true"></i><span class="ar" lang="ar">التوزيع والمرافق</span><span class="en" lang="en">Distribution & utilities</span></span></div><h3><span class="ar" lang="ar">قيادة فريق الصيانة والسلامة</span><span class="en" lang="en">Maintenance team leadership and safety</span></h3><p><span class="ar" lang="ar">تنظيم فرق الفنيين والصنايعية وتنسيق التنفيذ الميداني مع الالتزام بالسلامة، وهو ما أمارسه يوميا في عملي الحالي.</span><span class="en" lang="en">Organising technician and craftsmen teams and coordinating field execution with safety compliance, which is what I do every day in my current role.</span></p><div class="tools"><span class="tool"><span class="ar" lang="ar">إشراف ميداني</span><span class="en" lang="en">Field supervision</span></span><span class="tool"><span class="ar" lang="ar">التزام بالسلامة</span><span class="en" lang="en">Safety compliance</span></span></div></article><article class="svc" data-aud="poetry" data-domains="create" style="--rule:var(--create)"><div class="tags"><span class="tag"><i class="dot d-create" aria-hidden="true"></i><span class="ar" lang="ar">الكتابة والطباعة عند الطلب</span><span class="en" lang="en">Writing and print-on-demand</span></span></div><h3><span class="ar" lang="ar">كتابة الشعر العربي</span><span class="en" lang="en">Arabic poetry writing</span></h3><p><span class="ar" lang="ar">أكتب الشعر العربي. يمكنك طلب قصيدة حسب الموضوع أو المناسبة.</span><span class="en" lang="en">I write Arabic poetry. You can ask for a poem on a subject or for an occasion.</span></p></article><article class="svc" data-aud="poetry" data-domains="create" style="--rule:var(--create)"><div class="tags"><span class="tag"><i class="dot d-create" aria-hidden="true"></i><span class="ar" lang="ar">الكتابة والطباعة عند الطلب</span><span class="en" lang="en">Writing and print-on-demand</span></span></div><h3><span class="ar" lang="ar">كتابة قصص الأطفال</span><span class="en" lang="en">Children's story writing</span></h3><p><span class="ar" lang="ar">أكتب قصصا للأطفال بفكرة وشخصيات وأسلوب مناسب للعمر الذي تستهدفه.</span><span class="en" lang="en">I write stories for children, with an idea, characters and a style that suit the age you are targeting.</span></p></article><article class="svc" data-aud="print" data-domains="create" style="--rule:var(--create)"><div class="tags"><span class="tag"><i class="dot d-create" aria-hidden="true"></i><span class="ar" lang="ar">الكتابة والطباعة عند الطلب</span><span class="en" lang="en">Writing and print-on-demand</span></span></div><h3><span class="ar" lang="ar">الطباعة عند الطلب</span><span class="en" lang="en">Print-on-demand</span></h3><p><span class="ar" lang="ar">أعمل في الطباعة عند الطلب، ولدي حساب على Redbubble أنشر عليه التصميمات.</span><span class="en" lang="en">I work in print-on-demand and have a Redbubble account where I publish designs.</span></p><div class="tools"><span class="tool"><span class="ar" lang="ar">طباعة عند الطلب</span><span class="en" lang="en">Print-on-demand</span></span><span class="tool" dir="ltr">Redbubble</span></div><a class="svc-link" data-link="redbubble" hidden target="_blank" rel="noopener"><span class="ar" lang="ar">شاهد حسابي على Redbubble</span><span class="en" lang="en">See my Redbubble account</span></a></article><p class="svc-divider"><span class="ar" lang="ar">باقي خدماتي</span><span class="en" lang="en">More of my services</span></p></div>
+  </div>
+</section>
+
+<section class="sec" id="experience">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2><span class="ar" lang="ar">الخبرات</span><span class="en" lang="en">Experience</span></h2>
+      <p><span class="ar" lang="ar">ثلاث وظائف رئيسية، من الأحدث إلى الأقدم. لون كل موصل على الجانب يمثل المجال الذي عملت فيه.</span><span class="en" lang="en">Three main roles, newest first. Each conductor colour on the side marks the field I worked in.</span></p>
+    </div>
+    <div class="timeline">
+      <div class="bus" aria-hidden="true"><i class="d-food"></i><i class="d-cold"></i><i class="d-power"></i></div>
+      <article class="job d-power"><span class="tap" aria-hidden="true"></span><p class="when"><span class="ar" lang="ar">2019 – الآن</span><span class="en" lang="en">2019 – Present</span></p><h3><span class="ar" lang="ar">رئيس قسم شبكات الجهد المنخفض</span><span class="en" lang="en">Head of LV Network Department</span></h3><p class="org"><span class="ar" lang="ar">شركة الإسكندرية لتوزيع الكهرباء، الإسكندرية</span><span class="en" lang="en">Alexandria Electricity Distribution Company, Alexandria</span></p><p class="jobtag"><span class="tag"><i class="dot d-power" aria-hidden="true"></i><span class="ar" lang="ar">التوزيع والمرافق</span><span class="en" lang="en">Distribution & utilities</span></span></p><ul><li><span class="ar" lang="ar">تشغيل الشبكة وصيانتها وموازنة الأحمال والتوسعات والاستجابة للأعطال في غرف المحولات والمحولات التابعة للقسم.</span><span class="en" lang="en">Run LV network operations, maintenance, load balancing, extensions and fault response across the department's transformer rooms and transformers.</span></li><li><span class="ar" lang="ar">خطة تحسين سنوية تستهدف غرف المحولات الأكثر أعطالا، مع استبدال الشبكة الهوائية والكابلات الأرضية عند الحاجة، وتحويل المناطق عالية الحمل إلى خطط التوسع.</span><span class="en" lang="en">Yearly improvement plan targeting the most fault-prone transformer rooms, with overhead network and underground cable replacement when required. High-load areas move into expansion plans.</span></li><li><span class="ar" lang="ar">إدارة شبكات القباري: صيانة الجهد المنخفض والتقدير الفني ورسم الأصول على GIS، وتنفيذ أعمال البنية التحتية في مشروعي بشائر الخير والمترو والتوسعات المرتبطة بالطرق.</span><span class="en" lang="en">El-Qabbary Networks Administration: LV maintenance, technical estimation and GIS asset mapping; network infrastructure works on the Bashayer El-Kheir and Metro projects and road-related expansions.</span></li><li><span class="ar" lang="ar">إدارة شبكات الهانوفيل (3 سنوات): توسعات وموازنة أحمال وعدادات وصيانة غرف المحولات.</span><span class="en" lang="en">El-Hanovil Networks Administration (3 years): network extensions, load balancing, metering and transformer-room maintenance.</span></li><li><span class="ar" lang="ar">الإشراف على الفنيين والصنايعية وتنسيق التنفيذ الميداني والالتزام بالسلامة.</span><span class="en" lang="en">Supervising technicians and craftsmen, coordinating field execution and safety compliance.</span></li></ul></article><article class="job d-cold"><span class="tap" aria-hidden="true"></span><p class="when"><span class="ar" lang="ar">2016 – 2019</span><span class="en" lang="en">2016 – 2019</span></p><h3><span class="ar" lang="ar">مهندس صيانة تبريد، أنظمة الريفر</span><span class="en" lang="en">Refrigeration Maintenance Engineer, Reefer Systems</span></h3><p class="org"><span class="ar" lang="ar">أوشن إكسبرس للشحن، الإسكندرية</span><span class="en" lang="en">Ocean Express Shipping, Alexandria</span></p><p class="jobtag"><span class="tag"><i class="dot d-cold" aria-hidden="true"></i><span class="ar" lang="ar">سلسلة التبريد</span><span class="en" lang="en">Cold chain</span></span></p><ul><li><span class="ar" lang="ar">فحوصات ما قبل الرحلة لمنع أعطال سلسلة التبريد أثناء النقل.</span><span class="en" lang="en">Pre-trip inspections to prevent in-transit cold-chain failures.</span></li><li><span class="ar" lang="ar">تشخيص وإصلاح الأعطال الكهربائية وأعطال تحكم الكمبروسور وكروت الإلكترونيات في الحاويات المبردة التجارية، تحت ضغط مواعيد الشحن.</span><span class="en" lang="en">Diagnosed and repaired electrical, compressor-control and electronic control-board faults on commercial refrigerated containers under time-critical shipping schedules.</span></li></ul></article><article class="job d-food"><span class="tap" aria-hidden="true"></span><p class="when"><span class="ar" lang="ar">2011 – 2015</span><span class="en" lang="en">2011 – 2015</span></p><h3><span class="ar" lang="ar">مشرف صيانة كهرباء خطوط الإنتاج والمرافق</span><span class="en" lang="en">Production Lines & Utilities Electrical Maintenance Supervisor</span></h3><p class="org"><span class="ar" lang="ar">مجموعة النجار، الشركة المصرية الدولية للمنتجات الغذائية، الإسكندرية</span><span class="en" lang="en">El-Naggar Group, International Egyptian Co. for Food Products, Alexandria</span></p><p class="jobtag"><span class="tag"><i class="dot d-food" aria-hidden="true"></i><span class="ar" lang="ar">تصنيع الأغذية</span><span class="en" lang="en">Food manufacturing</span></span></p><ul><li><span class="ar" lang="ar">مسؤول عن الصيانة الكهربائية لمصنع العصائر بالكامل (خط زجاج وخط بلاستيك)، وماكينات حقن ونفخ البلاستيك، وضواغط الهواء والمرافق، مع الإشراف على فريق من الفنيين.</span><span class="en" lang="en">Responsible for electrical maintenance of the entire juice factory (one glass line, one plastic line), plastic injection and blow-molding machines, air compressors and utilities, supervising a team of technicians.</span></li><li><span class="ar" lang="ar">تجهيز معدات احتياطية للتبديل الفوري لتقليل زمن توقف الخط عند الأعطال.</span><span class="en" lang="en">Kept standby equipment ready for immediate changeover to minimise line stoppage when breakdowns happened.</span></li><li><span class="ar" lang="ar">صيانة نافخات SIDEL وماكينات التغليف بالانكماش والتغطية والتشيلرات والسخانات الصناعية، وتشخيص أعطال وحدات Siemens S7-300/400 وشبكات PROFIBUS/Modbus ومشغلات Danfoss وماكينات السيرفو.</span><span class="en" lang="en">Maintained SIDEL blowers, shrink wrappers, cappers, chillers and industrial heaters; diagnosed Siemens S7-300/400 PLCs, PROFIBUS/Modbus, Danfoss VFDs and servo drives.</span></li><li><span class="ar" lang="ar">دعم كهربائي لمحطة الأمونيا التي تخدم صالات التجميد (النطاق الكهربائي فقط)، ودعم الأعطال في مصانع معجون الطماطم والمعلبات ولحوم المراعي (خط البرجر).</span><span class="en" lang="en">Electrical support at the ammonia station serving the freezing halls (electrical scope only), and breakdown support at the tomato-paste, canned-food and Al Maraei meat (burger line) factories.</span></li></ul></article>
+    </div>
+    <div class="early">
+      <p><span class="ar" lang="ar">بدايات العمل: مهندس مبيعات في أنظمة القياس والتحكم والأتمتة، في Mntronic (2015 – 2016، دوام جزئي) وSamiram HCH (2010 – 2011).</span><span class="en" lang="en">Early career: Sales Engineer, Measurement and Control Automation, at Mntronic (2015 – 2016, part-time) and Samiram HCH (2010 – 2011).</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="skills">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2><span class="ar" lang="ar">المهارات</span><span class="en" lang="en">Skills</span></h2>
+    </div>
+    <div class="skills">
+      <div class="sk"><h3><span class="ar" lang="ar">الأتمتة والتحكم</span><span class="en" lang="en">Automation and control</span></h3><div class="tools"><span class="tool" dir="ltr">Siemens SIMATIC S7-300/400</span><span class="tool" dir="ltr">WinCC HMI</span><span class="tool" dir="ltr">PROFIBUS DP</span><span class="tool" dir="ltr">Modbus</span><span class="tool" dir="ltr">Danfoss VFD</span><span class="tool" dir="ltr">Servo drives</span></div></div><div class="sk"><h3><span class="ar" lang="ar">التوزيع والقوى</span><span class="en" lang="en">Power and distribution</span></h3><div class="tools"><span class="tool"><span class="ar" lang="ar">توزيع الجهد المنخفض</span><span class="en" lang="en">LV distribution</span></span><span class="tool"><span class="ar" lang="ar">غرف المحولات</span><span class="en" lang="en">Transformer rooms</span></span><span class="tool" dir="ltr">Switchgear</span></div></div><div class="sk"><h3><span class="ar" lang="ar">الصيانة</span><span class="en" lang="en">Maintenance</span></h3><div class="tools"><span class="tool"><span class="ar" lang="ar">صيانة وقائية</span><span class="en" lang="en">Preventive maintenance</span></span><span class="tool"><span class="ar" lang="ar">صيانة تصحيحية</span><span class="en" lang="en">Corrective maintenance</span></span><span class="tool"><span class="ar" lang="ar">تحليل جذور الأعطال</span><span class="en" lang="en">Root-cause analysis</span></span></div></div><div class="sk"><h3><span class="ar" lang="ar">البرامج</span><span class="en" lang="en">Software</span></h3><div class="tools"><span class="tool" dir="ltr">AutoCAD</span><span class="tool" dir="ltr">ArcGIS</span><span class="tool" dir="ltr">MATLAB</span></div></div><div class="sk"><h3><span class="ar" lang="ar">التدريب</span><span class="en" lang="en">Training</span></h3><div class="tools"><span class="tool" dir="ltr">Siemens STEP 7 PLC programming</span><span class="tool"><span class="ar" lang="ar">اختبار المحولات</span><span class="en" lang="en">Transformer testing</span></span><span class="tool"><span class="ar" lang="ar">تشخيص أعطال كابلات الجهد المتوسط</span><span class="en" lang="en">MV cable fault diagnostics</span></span><span class="tool"><span class="ar" lang="ar">صيانة المحطات الفرعية</span><span class="en" lang="en">Substation maintenance</span></span><span class="tool"><span class="ar" lang="ar">تحسين معامل القدرة</span><span class="en" lang="en">Power-factor correction</span></span><span class="tool"><span class="ar" lang="ar">شبكات Smart Grid</span><span class="en" lang="en">Smart Grid networks</span></span></div></div>
+      <div class="sk"><h3><span class="ar" lang="ar">اللغات</span><span class="en" lang="en">Languages</span></h3><p><span class="ar" lang="ar">العربية (لغة الأم). الإنجليزية (متوسط: قراءة قوية ومحادثة جيدة).</span><span class="en" lang="en">Arabic (native). English (intermediate: strong reading, good speaking).</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="jobs">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2><span class="ar" lang="ar">وظائف متاحة</span><span class="en" lang="en">Open positions</span></h2>
+      <p><span class="ar" lang="ar">أعمل ريكروتر بدوام جزئي مع Hiring Genius. هنا إعلانات الوظائف التي أعمل عليها.</span><span class="en" lang="en">I work part-time as a recruiter with Hiring Genius. These are the open positions I am working on.</span></p>
+    </div>
+    <div id="ads"></div>
+  </div>
+</section>
+
+<section class="sec" id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2><span class="ar" lang="ar">تواصل</span><span class="en" lang="en">Contact</span></h2>
+      <p><span class="ar" lang="ar">اكتب لي عن العطل أو المشروع. اختر الخدمة، وأضف التفاصيل، وافتح واتساب برسالة جاهزة.</span><span class="en" lang="en">Tell me about the fault or the project. Pick a service, add the details and open WhatsApp with the message ready.</span></p>
+    </div>
+    <div class="contact-grid">
+      <div>
+        <div class="crow"><span class="clabel"><span class="ar" lang="ar">الهاتف وواتساب</span><span class="en" lang="en">Phone and WhatsApp</span></span><span class="cval" dir="ltr"><a href="tel:+201224787657">+20 122 478 7657</a></span><button type="button" class="btn btn-mini" data-copy="+20 122 478 7657"><span class="ar" lang="ar">نسخ الرقم</span><span class="en" lang="en">Copy number</span></button></div>
+        <div class="crow"><span class="clabel"><span class="ar" lang="ar">البريد</span><span class="en" lang="en">Email</span></span><span class="cval" dir="ltr"><a href="mailto:Ahmed.ali.badr87@gmail.com">Ahmed.ali.badr87@gmail.com</a></span><button type="button" class="btn btn-mini" data-copy="Ahmed.ali.badr87@gmail.com"><span class="ar" lang="ar">نسخ البريد</span><span class="en" lang="en">Copy email</span></button></div>
+        <div class="hl" id="follow"></div>
+        <div class="crow"><span class="clabel"><span class="ar" lang="ar">الموقع</span><span class="en" lang="en">Location</span></span><span class="cval"><span class="ar" lang="ar">الإسكندرية، مصر</span><span class="en" lang="en">Alexandria, Egypt</span></span></div>
+        <div class="direct-actions">
+          <a class="btn btn-primary" href="https://wa.me/201224787657" target="_blank" rel="noopener"><span class="ar" lang="ar">راسلني على واتساب</span><span class="en" lang="en">Message me on WhatsApp</span></a>
+        </div>
+      </div>
+
+      <div class="builder">
+        <h3><span class="ar" lang="ar">جهّز رسالتك</span><span class="en" lang="en">Prepare your message</span></h3>
+        <div class="field">
+          <label for="svc"><span class="ar" lang="ar">الخدمة</span><span class="en" lang="en">Service</span></label>
+          <select id="svc"><option value="0" data-ar="نظام صيانة وقائية للمصنع" data-en="Preventive maintenance system for a plant">نظام صيانة وقائية للمصنع</option><option value="1" data-ar="أعطال خطوط الإنتاج والتحكم" data-en="Production-line faults and control systems">أعطال خطوط الإنتاج والتحكم</option><option value="2" data-ar="حاويات التبريد (Reefer)" data-en="Reefer container refrigeration">حاويات التبريد (Reefer)</option><option value="3" data-ar="شبكات الجهد المنخفض وغرف المحولات" data-en="LV networks and transformer rooms">شبكات الجهد المنخفض وغرف المحولات</option><option value="4" data-ar="رسم وتقدير فني للشبكات" data-en="Network mapping and technical estimation">رسم وتقدير فني للشبكات</option><option value="5" data-ar="قيادة فريق الصيانة والسلامة" data-en="Maintenance team leadership and safety">قيادة فريق الصيانة والسلامة</option><option value="6" data-ar="كتابة الشعر العربي" data-en="Arabic poetry writing">كتابة الشعر العربي</option><option value="7" data-ar="كتابة قصص الأطفال" data-en="Children's story writing">كتابة قصص الأطفال</option><option value="8" data-ar="الطباعة عند الطلب" data-en="Print-on-demand">الطباعة عند الطلب</option><option value="9" data-ar="استفسار آخر" data-en="Something else">استفسار آخر</option></select>
+        </div>
+        <div class="field">
+          <label for="details"><span class="ar" lang="ar">تفاصيل الطلب</span><span class="en" lang="en">Request details</span></label>
+          <textarea id="details" data-ph-ar="مثال: خط الإنتاج يتوقف عدة مرات في الأسبوع، أو قصيدة لمناسبة معينة." data-ph-en="Example: the production line stops several times a week, or a poem for a specific occasion." placeholder="مثال: خط الإنتاج يتوقف عدة مرات في الأسبوع، أو قصيدة لمناسبة معينة."></textarea>
+        </div>
+        <div>
+          <p class="preview-label"><span class="ar" lang="ar">الرسالة التي ستُفتح في واتساب</span><span class="en" lang="en">The message that opens in WhatsApp</span></p>
+          <p class="preview" id="preview"></p>
+        </div>
+        <div class="builder-actions">
+          <a class="btn btn-primary" id="wa-send" href="https://wa.me/201224787657" target="_blank" rel="noopener"><span class="ar" lang="ar">افتح واتساب بالرسالة</span><span class="en" lang="en">Open WhatsApp with this message</span></a>
+          <button type="button" class="btn" id="copy-msg"><span class="ar" lang="ar">نسخ الرسالة</span><span class="en" lang="en">Copy message</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span><span class="ar" lang="ar">© 2026 أحمد علي إبراهيم محمد</span><span class="en" lang="en">© 2026 Ahmed Ali Ibrahim Mohammad</span></span>
+    <span><span class="ar" lang="ar">مهندس كهرباء وصيانة، الإسكندرية</span><span class="en" lang="en">Electrical and maintenance engineer, Alexandria</span></span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"><span id="toast-text"></span></div>
+
+<script>
+(function(){
+  var WA = '201224787657';
+  var root = document.documentElement;
+  var KEYS = ['linkedin', 'youtube_lit', 'youtube_eng', 'redbubble'];
+  var state = { links: { redbubble: 'https://www.redbubble.com/people/fablious-arts/shop' }, jobsText: '' };
+
+  function $(id){ return document.getElementById(id); }
+  function mk(tag, cls, text){
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  function bilingual(ar, en){
+    var f = document.createDocumentFragment();
+    var a = mk('span', 'ar', ar); a.lang = 'ar';
+    var b = mk('span', 'en', en); b.lang = 'en';
+    f.appendChild(a); f.appendChild(b);
+    return f;
+  }
+  function lang(){ return root.lang === 'en' ? 'en' : 'ar'; }
+
+  var toastEl = $('toast');
+  var toastText = $('toast-text');
+  var toastTimer;
+  function toast(msg){
+    toastText.textContent = msg;
+    toastEl.classList.add('on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('on'); }, 2200);
+  }
+  function copy(text){
+    var l = lang();
+    function ok(){ toast(l === 'en' ? 'Copied' : 'تم النسخ'); }
+    function fail(){ toast(l === 'en' ? 'Copy was blocked. Select the text and copy it by hand.' : 'تعذر النسخ. حدّد النص وانسخه يدويا.'); }
+    try { navigator.clipboard.writeText(text).then(ok, fail); } catch (e) { fail(); }
+  }
+
+  var svc = $('svc');
+  var details = $('details');
+  var preview = $('preview');
+  var waSend = $('wa-send');
+  function message(){
+    var l = lang();
+    var s = svc.options[svc.selectedIndex].textContent;
+    var d = details.value.trim();
+    var head = l === 'en' ? 'Hello Eng. Ahmed, I would like to ask about: ' : 'السلام عليكم م. أحمد، أريد الاستفسار عن: ';
+    return head + s + (d ? '\n' + d : '');
+  }
+  function updateMessage(){
+    var m = message();
+    preview.textContent = m;
+    waSend.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(m);
+  }
+
+  var LABELS = {
+    linkedin: ['لينكد إن', 'LinkedIn'],
+    youtube_lit: ['يوتيوب الأدب والشعر', 'YouTube, literature and poetry'],
+    youtube_eng: ['يوتيوب الهندسة', 'YouTube, engineering'],
+    redbubble: ['ريد بابل', 'Redbubble']
+  };
+  function goodUrl(u){ return typeof u === 'string' && /^https?:\/\//i.test(u); }
+  function shown(u){ return u.replace(/^https?:\/\//i, '').replace(/\/$/, ''); }
+  function openLink(a, url){ a.href = url; a.target = '_blank'; a.rel = 'noopener'; }
+
+  function renderLinks(){
+    var L = state.links;
+    var hero = $('hero-links');
+    hero.textContent = '';
+    if (goodUrl(L.linkedin)){
+      var h = mk('a', null, 'LinkedIn'); openLink(h, L.linkedin); h.dir = 'ltr';
+      hero.appendChild(h);
+    }
+    var f = $('follow');
+    f.textContent = '';
+    KEYS.forEach(function(k){
+      if (!goodUrl(L[k])) return;
+      var row = mk('div', 'crow');
+      var lab = mk('span', 'clabel'); lab.appendChild(bilingual(LABELS[k][0], LABELS[k][1]));
+      var val = mk('span', 'cval'); val.dir = 'ltr';
+      var a = mk('a', null, shown(L[k])); openLink(a, L[k]);
+      val.appendChild(a); row.appendChild(lab); row.appendChild(val); f.appendChild(row);
+    });
+    document.querySelectorAll('[data-link]').forEach(function(el){
+      var u = L[el.getAttribute('data-link')];
+      if (goodUrl(u)){ openLink(el, u); el.hidden = false; } else { el.hidden = true; }
+    });
+  }
+
+  /* Hiring Genius jobs: plain text in jobs.txt next to this page.
+     A job is a block of lines separated from the next job by an empty line. The first line is the title.
+     "Key: value" lines (company, location, type, salary, deadline, apply) are optional. Lines starting with # are notes. */
+  var JOBKEYS = {
+    'الشركة': 'company', 'company': 'company',
+    'المكان': 'place', 'الموقع': 'place', 'location': 'place', 'place': 'place',
+    'النوع': 'type', 'type': 'type',
+    'الراتب': 'pay', 'salary': 'pay', 'pay': 'pay',
+    'آخر موعد': 'deadline', 'اخر موعد': 'deadline', 'deadline': 'deadline',
+    'التقديم': 'apply', 'للتقديم': 'apply', 'apply': 'apply',
+    'التفاصيل': 'details', 'details': 'details'
+  };
+  var JOBLABEL = {
+    company: ['الشركة', 'Company'], place: ['المكان', 'Location'], type: ['النوع', 'Type'],
+    pay: ['الراتب', 'Salary'], deadline: ['آخر موعد', 'Deadline']
+  };
+  var QCH = '"“”„«»';
+  var QLEAD = new RegExp('^[' + QCH + ']+'), QTRAIL = new RegExp('[' + QCH + ']+$');
+  function parseJobs(text){
+    var src = String(text || '').replace(/^﻿/, '');
+    var dashMode = /^\s*-{3,}\s*$/m.test(src);   /* with "---" lines, only those separate jobs; blank lines stay inside a job */
+    var jobs = [], cur = null;
+    src.split(/\r?\n/).forEach(function(raw){
+      var line = raw.trim();
+      if (line.charAt(0) === '#') return;
+      if (dashMode && /^-{3,}$/.test(line)){ cur = null; return; }
+      if (!line){ if (!dashMode) cur = null; return; }
+      if (!cur){ cur = { title: line, meta: [], body: [], apply: '' }; jobs.push(cur); return; }
+      var m = line.match(/^([^:：]{1,20})[:：]\s*(.*)$/);
+      var k = m ? JOBKEYS[m[1].trim().toLowerCase()] : null;
+      if (k === 'apply'){ cur.apply = m[2].trim(); return; }
+      if (k === 'details'){ if (m[2].trim()) cur.body.push({ text: m[2].trim() }); return; }
+      if (k){ if (m[2].trim()) cur.meta.push({ k: k, v: m[2].trim() }); return; }
+      var bl = line.match(/^[-•*]\s+(.+)$/);
+      cur.body.push(bl ? { text: bl[1].trim(), bullet: true } : { text: line });
+    });
+    jobs.forEach(function(j){
+      j.title = j.title.replace(QLEAD, '').replace(/\*/g, '').trim();
+      var last = j.body[j.body.length - 1];
+      if (last){ last.text = last.text.replace(QTRAIL, '').trim(); if (!last.text) j.body.pop(); }
+    });
+    return jobs;
+  }
+  /* WhatsApp style: *bold* becomes bold, links become links, stray * are dropped. Built with DOM nodes only. */
+  function inline(el, text){
+    var re = /\*([^*\n]+)\*|(https?:\/\/[^\s<>"'«»]+)/g, last = 0, m;
+    function plain(t){ if (t) el.appendChild(document.createTextNode(t.replace(/\*/g, ''))); }
+    while ((m = re.exec(text))){
+      plain(text.slice(last, m.index));
+      if (m[1] !== undefined){
+        var st = document.createElement('strong'); st.appendChild(document.createTextNode(m[1])); el.appendChild(st);
+      } else {
+        var u = m[2].replace(/[.,;:!?)\]]+$/, '');
+        var a = document.createElement('a'); openLink(a, u); a.textContent = u; a.dir = 'ltr'; el.appendChild(a);
+        plain(m[2].slice(u.length));
+      }
+      last = m.index + m[0].length;
+    }
+    plain(text.slice(last));
+  }
+  function isHead(t){
+    t = t.trim();
+    return /^\*[^*]+\*$/.test(t) || /^⭐/.test(t) || (t.length <= 40 && /[:：]$/.test(t) && t.indexOf('http') < 0);
+  }
+  function renderJobs(){ renderJobsRaw(); if (typeof applySearch === 'function') applySearch(); }
+  function renderJobsRaw(){
+    var box = $('ads');
+    box.textContent = '';
+    var jobs = parseJobs(state.jobsText);
+    if (!jobs.length){
+      var p = mk('p', 'hg-empty');
+      p.appendChild(bilingual('لا توجد وظائف معلنة الآن. عند توفر وظائف جديدة تظهر هنا.', 'No positions are listed right now. New openings appear here when they are available.'));
+      box.appendChild(p);
+      return;
+    }
+    var grid = mk('div', 'jobs-grid');
+    jobs.forEach(function(j, idx){
+      var card = mk('article', 'hg-job');
+      var h = mk('h3', j.title.length > 60 ? 'hg-title-long' : null, j.title); h.dir = 'auto';
+      card.appendChild(h);
+      if (j.meta.length){
+        var dl = mk('dl', 'hg-meta');
+        j.meta.forEach(function(x){
+          var dt = mk('dt'); dt.appendChild(bilingual(JOBLABEL[x.k][0], JOBLABEL[x.k][1]));
+          var dd = mk('dd', null, x.v); dd.dir = 'auto';
+          dl.appendChild(dt); dl.appendChild(dd);
+        });
+        card.appendChild(dl);
+      }
+      var body = mk('div', 'hg-body'); body.id = 'hg-body-' + idx;
+      var ul = null;
+      j.body.forEach(function(x){
+        if (x.bullet){
+          if (!ul){ ul = mk('ul', 'hg-list'); body.appendChild(ul); }
+          var li = mk('li'); li.dir = 'auto'; inline(li, x.text); ul.appendChild(li);
+        } else {
+          ul = null;
+          var t = mk('p', isHead(x.text) ? 'hg-text hg-head' : 'hg-text'); t.dir = 'auto'; inline(t, x.text); body.appendChild(t);
+        }
+      });
+      if (j.body.length){ card.appendChild(body); }
+      if (j.body.length > 8){
+        body.classList.add('clamped');
+        var more = mk('button', 'hg-more'); more.type = 'button';
+        more.setAttribute('aria-expanded', 'false'); more.setAttribute('aria-controls', body.id);
+        more.appendChild(bilingual('عرض كل التفاصيل', 'Show all details'));
+        more.addEventListener('click', function(){
+          var open = !body.classList.toggle('clamped');
+          more.setAttribute('aria-expanded', String(open));
+          more.textContent = '';
+          more.appendChild(open ? bilingual('إخفاء التفاصيل', 'Hide details') : bilingual('عرض كل التفاصيل', 'Show all details'));
+        });
+        card.appendChild(more);
+      }
+      if (j.apply){
+        var row = mk('div', 'hg-apply');
+        if (/^https?:\/\//i.test(j.apply)){
+          var a = mk('a', 'btn btn-primary btn-mini'); openLink(a, j.apply);
+          a.appendChild(bilingual('قدّم الآن', 'Apply now'));
+          row.appendChild(a);
+        } else {
+          var lab = mk('span', 'note'); lab.appendChild(bilingual('للتقديم', 'To apply'));
+          row.appendChild(lab);
+          if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(j.apply)){
+            var ea = mk('a', null, j.apply); ea.href = 'mailto:' + j.apply; ea.dir = 'ltr';
+            row.appendChild(ea);
+          } else {
+            var tx = mk('span'); tx.dir = 'auto'; inline(tx, j.apply);
+            row.appendChild(tx);
+          }
+        }
+        card.appendChild(row);
+      }
+      grid.appendChild(card);
+    });
+    box.appendChild(grid);
+  }
+
+  function applyLang(l){
+    root.lang = l;
+    root.dir = l === 'en' ? 'ltr' : 'rtl';
+    document.title = l === 'en' ? "Ahmed Ali Ibrahim | Electrical & Maintenance Engineer, Alexandria" : "أحمد علي إبراهيم | مهندس كهرباء وصيانة، الإسكندرية";
+    document.querySelectorAll('[data-ar]').forEach(function(el){ el.textContent = el.getAttribute('data-' + l); });
+    document.querySelectorAll('[data-ph-ar]').forEach(function(el){ el.placeholder = el.getAttribute('data-ph-' + l); });
+    document.querySelectorAll('[data-aria-ar]').forEach(function(el){ el.setAttribute('aria-label', el.getAttribute('data-aria-' + l)); });
+    renderJobs();
+    updateMessage();
+  }
+
+  $('lang-toggle').addEventListener('click', function(){
+    var next = lang() === 'en' ? 'ar' : 'en';
+    applyLang(next);
+    try { localStorage.setItem('lang', next); } catch (e) {}
+  });
+
+  document.querySelectorAll('.fbtn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var d = b.getAttribute('data-d');
+      document.querySelectorAll('.fbtn').forEach(function(x){ x.setAttribute('aria-pressed', String(x === b)); });
+      document.querySelectorAll('.svc').forEach(function(c){
+        c.hidden = d !== 'all' && c.getAttribute('data-domains').split(' ').indexOf(d) < 0;
+      });
+      var dv = document.querySelector('.svc-divider');
+      if (dv) dv.hidden = d !== 'all';
+    });
+  });
+
+
+  /* audience chooser: engineering / poetry / print. Links ending in #engineering, #poetry or #print open the page on that view. */
+  var AUDS = ['engineering', 'poetry', 'print'];
+  var mainEl = $('top');
+  var audBtns = document.querySelectorAll('.abtn');
+  var audViews = document.querySelectorAll('.aud-view');
+  function setAud(a, writeHash){
+    if (AUDS.indexOf(a) < 0) a = 'engineering';
+    mainEl.setAttribute('data-view', a);
+    audBtns.forEach(function(b){ b.setAttribute('aria-pressed', String(b.getAttribute('data-aud') === a)); });
+    audViews.forEach(function(v){ v.hidden = v.getAttribute('data-aud') !== a; });
+    var all = document.querySelector('.fbtn[data-d="all"]');
+    if (all) all.click();
+    if (writeHash){
+      try { history.replaceState(null, '', '#' + a); } catch (e) {}
+    }
+  }
+  audBtns.forEach(function(b){
+    b.addEventListener('click', function(){ setAud(b.getAttribute('data-aud'), true); });
+  });
+  function audFromHash(){
+    var h = (location.hash || '').replace('#', '');
+    if (AUDS.indexOf(h) >= 0) setAud(h, false);
+  }
+  window.addEventListener('hashchange', audFromHash);
+  audFromHash();
+
+
+  /* search: one box filters services, experience, skills and the jobs list.
+     Matching ignores Arabic diacritics and the usual spelling variants (alef, ya, ta marbuta), digits and letter case. */
+  var qIn = $('q'), qClear = $('sclear'), qSum = $('ssum'), qHint = $('shint'), qSec = $('search');
+  var SEC_IDS = ['services', 'experience', 'skills', 'jobs'];
+  var SEC_LAB = { services: ['الخدمات', 'Services'], experience: ['الخبرات', 'Experience'], skills: ['المهارات', 'Skills'], jobs: ['الوظائف', 'Jobs'] };
+  var SEC_SEL = { services: '#services .svc', experience: '#experience .job, #experience .early', skills: '#skills .sk', jobs: '#ads .hg-job' };
+  var searchOn = false;
+  var TASHKEEL = /[ً-ٰٟۖ-ۭـ]/;
+
+  function normStr(str){
+    var out = '', map = [];
+    for (var i = 0; i < str.length; i++){
+      var c = str.charAt(i);
+      if (TASHKEEL.test(c)) continue;
+      var code = c.charCodeAt(0);
+      if (c === 'أ' || c === 'إ' || c === 'آ' || c === 'ٱ') c = 'ا';
+      else if (c === 'ى' || c === 'ی') c = 'ي';
+      else if (c === 'ة') c = 'ه';
+      else if (c === 'ؤ') c = 'و';
+      else if (c === 'ئ') c = 'ي';
+      else if (code >= 0x660 && code <= 0x669) c = String(code - 0x660);
+      else if (code >= 0x6F0 && code <= 0x6F9) c = String(code - 0x6F0);
+      else c = c.toLowerCase();
+      for (var k = 0; k < c.length; k++){ out += c.charAt(k); map.push(i); }
+    }
+    return { s: out, map: map };
+  }
+  function itemsOf(id){ return Array.prototype.slice.call(document.querySelectorAll(SEC_SEL[id])); }
+  function hasAll(text, terms){
+    var s = normStr(text).s;
+    for (var i = 0; i < terms.length; i++){ if (s.indexOf(terms[i]) < 0) return false; }
+    return true;
+  }
+  function clearMarks(){
+    var ms = document.querySelectorAll('mark.hit');
+    for (var i = 0; i < ms.length; i++){
+      var m = ms[i], p = m.parentNode;
+      if (!p) continue;
+      p.replaceChild(document.createTextNode(m.textContent), m);
+      p.normalize();
+    }
+  }
+  function markIn(el, terms){
+    var walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null), nodes = [], n;
+    while ((n = walker.nextNode())) nodes.push(n);
+    nodes.forEach(function(tn){
+      var t = tn.nodeValue;
+      if (!t || !t.trim()) return;
+      var nm = normStr(t), ranges = [];
+      terms.forEach(function(term){
+        var from = 0, i;
+        while ((i = nm.s.indexOf(term, from)) >= 0){ ranges.push([i, i + term.length]); from = i + term.length; }
+      });
+      if (!ranges.length) return;
+      ranges.sort(function(a, b){ return a[0] - b[0]; });
+      var merged = [ranges[0].slice()];
+      for (var r = 1; r < ranges.length; r++){
+        var last = merged[merged.length - 1];
+        if (ranges[r][0] <= last[1]) last[1] = Math.max(last[1], ranges[r][1]); else merged.push(ranges[r].slice());
+      }
+      var frag = document.createDocumentFragment(), pos = 0;
+      merged.forEach(function(rg){
+        var a = Math.max(nm.map[rg[0]], pos), b = nm.map[rg[1] - 1] + 1;
+        if (b <= a) return;
+        if (a > pos) frag.appendChild(document.createTextNode(t.slice(pos, a)));
+        var m = document.createElement('mark'); m.className = 'hit'; m.textContent = t.slice(a, b);
+        frag.appendChild(m); pos = b;
+      });
+      if (pos < t.length) frag.appendChild(document.createTextNode(t.slice(pos)));
+      tn.parentNode.replaceChild(frag, tn);
+    });
+  }
+  function resetFieldFilter(){
+    document.querySelectorAll('.svc').forEach(function(c){ c.hidden = false; });
+    document.querySelectorAll('.fbtn').forEach(function(x){ x.setAttribute('aria-pressed', String(x.getAttribute('data-d') === 'all')); });
+  }
+  function restoreAll(){
+    document.querySelectorAll('.s-off').forEach(function(e){ e.classList.remove('s-off'); });
+    itemsOf('jobs').forEach(function(job){
+      if (job.getAttribute('data-s-open')){
+        job.removeAttribute('data-s-open');
+        var body = job.querySelector('.hg-body'), more = job.querySelector('.hg-more');
+        if (body && more && !body.classList.contains('clamped')) more.click();
+      }
+    });
+  }
+  function arResults(n){ return n === 1 ? 'نتيجة واحدة' : n === 2 ? 'نتيجتان' : n >= 3 && n <= 10 ? n + ' نتائج' : n + ' نتيجة'; }
+  function buildSummary(total, counts, raw){
+    qSum.textContent = '';
+    if (!total){
+      var p = mk('span', 'snone');
+      var pa = mk('span', 'ar', 'لا توجد نتائج عن «' + raw + '». جرّب كلمة أخرى، أو '); pa.lang = 'ar';
+      var pe = mk('span', 'en', 'No results for “' + raw + '”. Try another word, or '); pe.lang = 'en';
+      p.appendChild(pa); p.appendChild(pe);
+      var a = mk('a'); a.href = '#contact'; a.appendChild(bilingual('اكتب لي مباشرة', 'write to me directly'));
+      p.appendChild(a);
+      qSum.appendChild(p);
+      return;
+    }
+    var c = mk('span', 'scount');
+    c.appendChild(bilingual(arResults(total), total + (total === 1 ? ' result' : ' results')));
+    qSum.appendChild(c);
+    SEC_IDS.forEach(function(id){
+      if (!counts[id]) return;
+      var j = mk('a', 'sjump'); j.href = '#' + id;
+      var lab = mk('span'); lab.appendChild(bilingual(SEC_LAB[id][0], SEC_LAB[id][1]));
+      j.appendChild(lab); j.appendChild(mk('b', null, String(counts[id])));
+      qSum.appendChild(j);
+    });
+  }
+  function applySearch(){
+    if (!qIn) return;
+    clearMarks();
+    var raw = qIn.value, nq = normStr(raw).s.trim();
+    var active = nq.length >= 2;
+    qClear.hidden = !raw;
+    document.documentElement.classList.toggle('q-on', active);
+    qSec.classList.toggle('has-q', active);
+    if (!active){
+      if (searchOn){ restoreAll(); searchOn = false; }
+      qHint.hidden = false; qSum.hidden = true; qSum.textContent = '';
+      return;
+    }
+    if (!searchOn){ resetFieldFilter(); searchOn = true; }
+    var terms = nq.split(/\s+/), counts = {}, total = 0;
+    SEC_IDS.forEach(function(id){
+      var n = 0;
+      itemsOf(id).forEach(function(it){
+        var hit = hasAll(it.textContent, terms);
+        it.classList.toggle('s-off', !hit);
+        if (hit){ n++; markIn(it, terms); }
+      });
+      $(id).classList.toggle('s-off', n === 0);
+      counts[id] = n; total += n;
+    });
+    qHint.hidden = true; qSum.hidden = false;
+    buildSummary(total, counts, raw.trim());
+    /* a matching ad opens by itself when the match sits in the collapsed part */
+    itemsOf('jobs').forEach(function(job){
+      if (job.classList.contains('s-off') || job.getAttribute('data-s-open')) return;
+      var body = job.querySelector('.hg-body'), more = job.querySelector('.hg-more');
+      if (!body || !more || !body.classList.contains('clamped')) return;
+      var br = body.getBoundingClientRect(), limit = br.top + br.height * 0.66, hidden = false;
+      body.querySelectorAll('mark.hit').forEach(function(m){ if (m.getBoundingClientRect().bottom > limit) hidden = true; });
+      if (hidden){ job.setAttribute('data-s-open', '1'); more.click(); }
+    });
+  }
+  function setQuery(v){ qIn.value = v; applySearch(); }
+  var qTimer;
+  qIn.addEventListener('input', function(){ clearTimeout(qTimer); qTimer = setTimeout(applySearch, 110); });
+  qIn.addEventListener('search', function(){ applySearch(); });
+  qIn.addEventListener('keydown', function(e){ if (e.key === 'Escape' && qIn.value){ e.preventDefault(); setQuery(''); } });
+  qClear.addEventListener('click', function(){ setQuery(''); qIn.focus(); });
+  $('sform').addEventListener('submit', function(e){
+    e.preventDefault(); clearTimeout(qTimer); applySearch();
+    var first = SEC_IDS.filter(function(id){ return !$(id).classList.contains('s-off'); })[0];
+    if (searchOn && first){ qIn.blur(); $(first).scrollIntoView(); }
+  });
+  $('hsearch').addEventListener('click', function(){ qSec.scrollIntoView(); qIn.focus({ preventScroll: true }); });
+  document.querySelectorAll('.qchip').forEach(function(b){ b.addEventListener('click', function(){ setQuery(b.textContent); }); });
+  document.querySelectorAll('.fbtn').forEach(function(b){ b.addEventListener('click', function(){ if (qIn.value) setQuery(''); }); });
+
+  document.querySelectorAll('[data-copy]').forEach(function(b){
+    b.addEventListener('click', function(){ copy(b.getAttribute('data-copy')); });
+  });
+  $('copy-msg').addEventListener('click', function(){ copy(message()); });
+  svc.addEventListener('change', updateMessage);
+  details.addEventListener('input', updateMessage);
+
+  /* account links: site.json next to this page. A missing or broken file keeps the defaults. */
+  function loadLinks(){
+    fetch('site.json', { cache: 'no-cache' }).then(function(r){ return r.ok ? r.json() : null; }).then(function(j){
+      if (j && typeof j === 'object'){
+        KEYS.forEach(function(k){ if (typeof j[k] === 'string') state.links[k] = j[k].trim(); });
+      }
+      renderLinks();
+    }).catch(function(){ renderLinks(); });
+  }
+  /* Hiring Genius jobs: jobs.txt next to this page. Revalidated on every visit, so an edit shows up quickly. */
+  function loadJobs(){
+    fetch('jobs.txt', { cache: 'no-cache' }).then(function(r){ return r.ok ? r.text() : ''; }).then(function(t){
+      state.jobsText = t; renderJobs();
+    }).catch(function(){ renderJobs(); });
+  }
+
+  renderLinks();
+  var saved = null;
+  try { saved = localStorage.getItem('lang'); } catch (e) {}
+  applyLang(saved === 'en' ? 'en' : 'ar');
+  loadLinks();
+  loadJobs();
+})();
+</script>
+</body>
+</html>
